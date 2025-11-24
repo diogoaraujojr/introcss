@@ -1,0 +1,75 @@
+body{
+background-color: aqua;
+}
+
+header{
+    background-color: antiquewhite;
+    text-align: center;
+}
+
+.cabecalho{
+    background-color: antiquewhite;
+    text-align: center;
+}
+
+.titulo{
+    
+}
+
+#menu{
+    background-color: black;
+    padding: 5px;
+}
+
+.container-robo{
+    border-style: solid;
+    border-width: 5px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+a{
+    color: white;
+    background-color: blue;
+    padding: 5px;
+    text-decoration: none;
+}
+
+main{
+background-color: magenta;
+padding: 20px;
+}
+
+img{
+    display: block;
+    width: 100px;
+}
+
+p{
+    background-color: blue;
+    color: aliceblue;
+    border-color: yellow;
+    border-style: solid;
+    border-width: 5px;
+    border-radius: 10px;
+    margin: 10px;
+
+    width: 50%;
+    height: 200px;
+
+    text-align: justify;
+}
+
+footer{
+background-color: beige;
+}
+
+em{
+    background-color: aquamarine;
+    color: black;
+}
+
+mark{
+    padding: 2px;
+    border-style: solid;
+}
